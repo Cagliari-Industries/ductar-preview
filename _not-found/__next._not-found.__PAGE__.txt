@@ -1,0 +1,31 @@
+1:"$Sreact.fragment"
+2:"/ductar-preview/_next/static/chunks/3i726nommjxxo.js"
+3:I[85163,["$2"],"default"]
+4:I[12015,["$2"],"default"]
+5:"/ductar-preview/_next/static/chunks/3dk7fny3bl2n8.js"
+6:I[30592,["$2","$5"],""]
+d:I[28443,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[28443,["$2"],"$11"]
+13:"MetadataBoundary"
+14:I[28443,["$2"],"$13"]
+:HL["/ductar-preview/_next/static/chunks/3dp6fz-4qbneb.css","style"]
+8:X
+b:X
+b:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"shell py-24","children":[["$","h1",null,{"className":"text-3xl","children":"No encontramos esta página"}],["$","p",null,{"className":"mt-5 text-lg","children":"La dirección puede estar mal escrita o la página ya no existe."}],["$","$L6",null,{"href":"/","className":"mt-8 inline-block py-2 font-bold text-deep-blue underline underline-offset-4","children":"Ir al inicio"}]]}],[["$","script","script-0",{"src":"/ductar-preview/_next/static/chunks/3dk7fny3bl2n8.js","async":true}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$8"}}]]
+9:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/ductar-preview/_next/static/chunks/3dp6fz-4qbneb.css","precedence":"next"}],["$","script","script-0",{"src":"/ductar-preview/_next/static/chunks/3i726nommjxxo.js","async":true}]],["$","html",null,{"lang":"es-AR","className":"TZur0a_variable b88LcG_variable","children":["$","body",null,{"className":"font-sans antialiased","children":[["$","div",null,{"className":"border-b border-silver bg-mist px-5 py-1 text-center text-sm print:hidden","children":[["$","p",null,{"className":"pt-1","children":"Vista previa: esta página todavía no está publicada."}],["$","nav",null,{"aria-label":"Versiones","className":"flex flex-wrap justify-center gap-x-5","children":[["$","a","/ductar-preview",{"href":"/ductar-preview/","aria-current":"page","className":"py-2 text-deep-blue underline underline-offset-4 aria-[current]:font-bold aria-[current]:no-underline","children":"Página actual"}],["$","a","/ductar-preview/concepto-a",{"href":"/ductar-preview/concepto-a/","className":"py-2 text-deep-blue underline underline-offset-4 aria-[current]:font-bold aria-[current]:no-underline","children":"Concepto A"}],["$","a","/ductar-preview/concepto-b",{"href":"/ductar-preview/concepto-b/","className":"py-2 text-deep-blue underline underline-offset-4 aria-[current]:font-bold aria-[current]:no-underline","children":"Concepto B"}]]}]]}],["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"shell py-24","children":[["$","h1",null,{"className":"text-3xl","children":"No encontramos esta página"}],["$","p",null,{"className":"mt-5 text-lg","children":"La dirección puede estar mal escrita o la página ya no existe."}],["$","$L6",null,{"href":"/","className":"mt-8 inline-block py-2 font-bold text-deep-blue underline underline-offset-4","children":"Ir al inicio"}]]}],[]]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0E2440"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Página no encontrada | Ductar"}],["$","meta","1",{"name":"description","content":"Fabricamos conductos de aire a medida en chapa galvanizada, con filtros y rejillas. Entregamos en Argentina y Chile. Pedí presupuesto para tu obra."}],["$","link","2",{"rel":"manifest","href":"/ductar-preview/icons/site.webmanifest"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","link","4",{"rel":"canonical","href":"https://ductar.com.ar/"}],["$","meta","5",{"property":"og:title","content":"Ductar | Conductos de aire a medida"}],["$","meta","6",{"property":"og:description","content":"Fabricamos conductos de aire a medida en chapa galvanizada, con filtros y rejillas. Entregamos en Argentina y Chile. Pedí presupuesto para tu obra."}],["$","meta","7",{"property":"og:url","content":"https://ductar.com.ar/"}],["$","meta","8",{"property":"og:site_name","content":"Ductar"}],["$","meta","9",{"property":"og:locale","content":"es_AR"}],["$","meta","10",{"property":"og:image","content":"https://ductar.com.ar/icons/social-avatar.png"}],["$","meta","11",{"property":"og:image:alt","content":"Símbolo de Ductar"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary"}],["$","meta","14",{"name":"twitter:title","content":"Ductar | Conductos de aire a medida"}],["$","meta","15",{"name":"twitter:description","content":"Fabricamos conductos de aire a medida en chapa galvanizada, con filtros y rejillas. Entregamos en Argentina y Chile. Pedí presupuesto para tu obra."}],["$","meta","16",{"name":"twitter:image","content":"https://ductar.com.ar/icons/social-avatar.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Símbolo de Ductar"}],["$","link","18",{"rel":"icon","href":"/ductar-preview/favicon.ico","sizes":"any"}],["$","link","19",{"rel":"icon","href":"/ductar-preview/icons/favicon.svg","type":"image/svg+xml"}],"$L15","$L16"]}]}],null]}],"$L17"]}],"p":"$@18","v":null,"s":"$8"}},"u":"$@19","b":"pXgGp16fIH25EhwhTzOJv"}
+1a:I[5114,["$2"],"IconMark"]
+f:null
+15:["$","link","20",{"rel":"apple-touch-icon","href":"/ductar-preview/icons/apple-touch-icon.png"}]
+16:["$","$L1a","21",{}]
+17:["$","meta",null,{"name":"next-size-adjust","content":""}]
+8:300
+19:true
+8:C
+a:"$undefined"
+7:"$undefined"
+18:"$undefined"
+10:"$undefined"

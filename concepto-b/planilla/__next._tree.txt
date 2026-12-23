@@ -1,0 +1,6 @@
+:HL["/ductar-preview/concepto-b/_next/static/chunks/3qr6l127ljp2n.css","style"]
+:HL["/ductar-preview/concepto-b/_next/static/media/DejaVuSans-s.p.21vvgh3zlw2i6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ductar-preview/concepto-b/_next/static/media/DejaVuSans_Bold-s.p.1cx-ka3jy07b6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"planilla","h":96,"c":"$Q2"}]]
+0:{"b":"KGI1rpmG28mmmv-GrbmK7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
