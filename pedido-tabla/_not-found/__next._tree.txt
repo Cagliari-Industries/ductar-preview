@@ -1,0 +1,4 @@
+:HL["/ductar-preview/pedido-tabla/_next/static/chunks/19f7e5j8r8a33.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"URM_mpqVlf5vpO1-4S0Vl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
