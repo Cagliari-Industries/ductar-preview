@@ -3,4 +3,4 @@
 :HL["/ductar-preview/_next/static/media/DejaVuSans_Bold-s.p.1cx-ka3jy07b6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"planilla","h":96,"c":"$Q2"}]]
-0:{"b":"6igbn74R6IEVw2wdin9XI","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"CMzVk80SOQAycGDO8VND_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
